@@ -1,6 +1,6 @@
 # Specify filepatterns you want git to ignore.
-**/*.vscode
-**/*.code-workspace
-**/*__*
-__pycache__
+__pycache__/
 *zig-*
+.build/
+.cache/
+.out/
